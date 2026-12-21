@@ -4,6 +4,10 @@ A Purdue MSBAIM Industry Practicum application for recommending trainer headcoun
 
 [Project website](https://aadimandal.github.io/workforce-planning-website/) · [Review walkthrough](docs/Faculty_Review.md) · [Input contract](docs/Input_Contract.md) · [Methodology](docs/Methodology.md)
 
+## Business problem
+
+Managers need to schedule enough trainers for uneven booking demand while keeping paid hours within budget. The planner shows the cost and coverage trade-offs of each staffing option before a manager approves a schedule. Weekly updates use newly completed booking history and protect staffing already committed.
+
 ## What the application does
 
 - Forecasts eligible buffered registrations using Histogram Gradient Boosting with Q80, Q90 and Q95 demand protection.
@@ -14,6 +18,16 @@ A Purdue MSBAIM Industry Practicum application for recommending trainer headcoun
 ![Synthetic four-week staffing plan in the Workforce Planning interface](docs/screenshots/synthetic-plan.png)
 
 [View the synthetic strategy comparison screenshot](docs/screenshots/synthetic-comparison.png).
+
+## Technical architecture
+
+| Component | Responsibility |
+| --- | --- |
+| [Streamlit application](app/workforce_planner.py) | Review bookings, compare options, save plans and export schedules. |
+| [Registration model](src/practicum/registration_profile.py) | Validate operating history, build pre-origin features and forecast four weeks of workload. |
+| [Staffing engine](src/practicum/stage2_engine.py) | Select feasible shift patterns and calculate paid hours for anonymous trainer positions. |
+| [Weekly replanning](app/sequential_replanning_v101.py) | Preserve committed staffing and recalculate editable dates from cumulative history. |
+| [Synthetic generator](scripts/generate_practice.py) and [tests](tests/) | Reproduce the practice files and verify the 24 supported staffing combinations. |
 
 ## Install and run
 
@@ -51,7 +65,13 @@ git diff --exit-code -- examples/
 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=src:app python -m unittest discover -s tests -v
 ```
 
-## Interpretation and limits
+## Interpret the results
+
+In the screenshot, the Balanced / Cost-efficient plan for Practice Facility 1 uses 830 paid trainer-hours at an assumed $20 per hour, or $16,600 in modeled wages. It shows zero uncovered trainer-hours against that synthetic forecast. The example illustrates how to reconcile the Excel totals. It does not measure actual payroll, realized coverage or savings.
+
+Compare options using the same facility, dates, operating hours and wage basis. Review uncovered hours alongside expense. Use the interval schedule to locate gaps and check the protected dates before approving an update. For operational use, confirm local capacity, staffing rules and employee availability.
+
+## Limitations
 
 Registration counts are a workload proxy. Model estimates are conditional on the supplied calendar, capacity, wage and workload assumptions. Estimated wages exclude taxes, benefits and overhead. Synthetic runs do not establish forecast calibration, actual savings, roster feasibility or operational approval. The bundled data uses Eastern and Central time zones to exercise local-time validation. Windows and independent native installation have not been verified.
 
@@ -61,8 +81,8 @@ Developed collaboratively by a four-member Purdue MSBAIM Industry Practicum team
 
 - Aaditya Mandal
 - Cole Richard Bailey
-- Omkar Kulkarni
 - Nivedita Sudhir Patil
+- Omkar Kulkarni
 
 **Faculty Advisor** Professor Prateek Jaiswal.
 

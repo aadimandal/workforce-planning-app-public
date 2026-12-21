@@ -1,0 +1,83 @@
+[
+  {
+    "id": "facility_1",
+    "label": "Practice Facility 1",
+    "timezone": "America/New_York",
+    "settings": {
+      "capacity": 6,
+      "hourly_rate": 20.0,
+      "athletes_per_trainer": 4,
+      "min_trainers": 2,
+      "min_shift_hours": 2.0,
+      "weekday_open": 13,
+      "weekday_close": 19,
+      "weekend_open": 13,
+      "weekend_close": 19,
+      "closed_dates": []
+    },
+    "validation_status": "provisional_historical_testing",
+    "approved": false,
+    "synthetic": true,
+    "timezone_note": "Practice configuration timezone."
+  },
+  {
+    "id": "facility_2",
+    "label": "Practice Facility 2",
+    "timezone": "America/Chicago",
+    "settings": null,
+    "validation_status": "provisional_historical_testing",
+    "approved": false,
+    "synthetic": true,
+    "timezone_note": "Practice configuration timezone."
+  },
+  {
+    "id": "facility_3",
+    "label": "Practice Facility 3",
+    "timezone": "America/New_York",
+    "settings": null,
+    "validation_status": "provisional_historical_testing",
+    "approved": false,
+    "synthetic": true,
+    "timezone_note": "Practice configuration timezone."
+  },
+  {
+    "id": "facility_4",
+    "label": "Practice Facility 4",
+    "timezone": "America/New_York",
+    "settings": null,
+    "validation_status": "provisional_historical_testing",
+    "approved": false,
+    "synthetic": true,
+    "timezone_note": "Practice configuration timezone."
+  },
+  {
+    "id": "facility_5",
+    "label": "Practice Facility 5",
+    "timezone": "America/New_York",
+    "settings": null,
+    "validation_status": "provisional_historical_testing",
+    "approved": false,
+    "synthetic": true,
+    "timezone_note": "Practice configuration timezone."
+  },
+  {
+    "id": "facility_6",
+    "label": "Practice Facility 6",
+    "timezone": "America/New_York",
+    "settings": null,
+    "validation_status": "provisional_historical_testing",
+    "approved": false,
+    "synthetic": true,
+    "timezone_note": "Practice configuration timezone."
+  },
+  {
+    "id": "facility_7",
+    "label": "Practice Facility 7",
+    "timezone": "America/New_York",
+    "settings": null,
+    "validation_status": "provisional_historical_testing",
+    "approved": false,
+    "synthetic": true,
+    "timezone_note": "Practice configuration timezone."
+  }
+]

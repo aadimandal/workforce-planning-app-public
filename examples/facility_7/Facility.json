@@ -1,0 +1,56 @@
+{
+  "profile": {
+    "location_id": "facility_7",
+    "timezone": "America/New_York",
+    "source_system": "Faculty synthetic",
+    "source_version": "faculty-synthetic-v1",
+    "provider_customer_id": "synthetic-classroom",
+    "provider_location_id": "synthetic-7",
+    "configuration_version": "faculty-practice-v1",
+    "calendar_version": "faculty-calendar-v1",
+    "source_data_class": "synthetic",
+    "weekly_hours": {
+      "Monday": {
+        "open": "13:00",
+        "close": "19:30"
+      },
+      "Tuesday": {
+        "open": "13:00",
+        "close": "19:30"
+      },
+      "Wednesday": {
+        "open": "13:00",
+        "close": "19:30"
+      },
+      "Thursday": {
+        "open": "13:00",
+        "close": "19:30"
+      },
+      "Friday": {
+        "open": "13:00",
+        "close": "19:30"
+      },
+      "Saturday": {
+        "open": "10:30",
+        "close": "17:00"
+      },
+      "Sunday": {
+        "open": "10:30",
+        "close": "17:00"
+      }
+    },
+    "dated_exceptions": {
+      "2025-02-17": {
+        "closed": true
+      }
+    },
+    "staffing_assumptions": {
+      "capacity": 6,
+      "min_trainers": 2,
+      "athletes_per_trainer": 4,
+      "hourly_rate": 20.0,
+      "min_shift_hours": 2.0
+    }
+  },
+  "configuration_sha256": "14cfbb756440952547765487b0f43a36f2a53afd70c266c50d067037d16c23a7"
+}

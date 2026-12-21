@@ -1,0 +1,56 @@
+{
+  "profile": {
+    "location_id": "facility_2",
+    "timezone": "America/Chicago",
+    "source_system": "Faculty synthetic",
+    "source_version": "faculty-synthetic-v1",
+    "provider_customer_id": "synthetic-classroom",
+    "provider_location_id": "synthetic-2",
+    "configuration_version": "faculty-practice-v1",
+    "calendar_version": "faculty-calendar-v1",
+    "source_data_class": "synthetic",
+    "weekly_hours": {
+      "Monday": {
+        "open": "13:00",
+        "close": "19:30"
+      },
+      "Tuesday": {
+        "open": "13:00",
+        "close": "19:30"
+      },
+      "Wednesday": {
+        "open": "13:00",
+        "close": "19:30"
+      },
+      "Thursday": {
+        "open": "13:00",
+        "close": "19:30"
+      },
+      "Friday": {
+        "open": "13:00",
+        "close": "19:30"
+      },
+      "Saturday": {
+        "open": "10:30",
+        "close": "17:00"
+      },
+      "Sunday": {
+        "open": "10:30",
+        "close": "17:00"
+      }
+    },
+    "dated_exceptions": {
+      "2025-02-17": {
+        "closed": true
+      }
+    },
+    "staffing_assumptions": {
+      "capacity": 6,
+      "min_trainers": 2,
+      "athletes_per_trainer": 4,
+      "hourly_rate": 20.0,
+      "min_shift_hours": 2.0
+    }
+  },
+  "configuration_sha256": "4917a70b4eb2d1fdafd999bb214ef0c9aae7090eb3a43367e1e86e357ff65e97"
+}
